@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olive Multi Cuisine Restaurant | Fine Dining in Roorkee</title>
+    <meta name="description" content="Experience the finest North Indian and Chinese cuisine at Olive Multi Cuisine Restaurant, located in Civil Lines, Roorkee.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- New Fonts: Cinzel, Great Vibes, Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Great+Vibes&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/919999999999" target="_blank" class="float-btn whatsapp-btn" aria-label="WhatsApp Us">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        </a>
+        <a href="tel:+919999999999" class="float-btn call-btn" aria-label="Call Us">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        </a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">OLIVE</a>
+            <div class="nav-links">
+                <a href="#about">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#reservation">Reservation</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#about" class="mobile-link">Our Story</a>
+        <a href="#menu" class="mobile-link">Menu</a>
+        <a href="#reviews" class="mobile-link">Reviews</a>
+        <a href="#reservation" class="mobile-link">Reservation</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Hero Section with Video Background -->
+    <header class="hero" id="home">
+        <div class="hero-video-wrapper">
+            <!-- Background video with parallax effect -->
+            <video autoplay loop muted playsinline class="hero-video" id="hero-video" poster="assets/images/hero-fallback.png">
+                <source src="https://cdn.coverr.co/videos/coverr-chef-preparing-food-in-a-pan-4309/1080p.mp4" type="video/mp4">
+            </video>
+            <!-- Gradient mask to blend video into the next section -->
+            <div class="video-overlay"></div>
+            <div class="hero-gradient-bottom"></div>
+        </div>
+        <div class="hero-content fade-in-up">
+            <h3 class="hero-script">Welcome to</h3>
+            <h1 class="hero-title">Olive Multi Cuisine</h1>
+            <p class="hero-subtitle">A Symphony of Flavors in Roorkee</p>
+            <a href="#reservation" class="btn-primary">Book a Table</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container about-grid">
+            <div class="about-text scroll-reveal slide-right">
+                <h2 class="section-title">Our Story</h2>
+                <h3 class="section-subtitle">Exquisite Dining in Civil Lines</h3>
+                <p>Located in the heart of Roorkee, Olive Multi Cuisine Restaurant is a culinary sanctuary where tradition meets modern gastronomy. We take pride in offering an unforgettable dining experience, featuring the finest North Indian and Chinese delicacies.</p>
+                <p>From our rich, creamy Butter Chicken to our perfectly crafted Chinese appetizers, every dish is prepared with passion and premium ingredients.</p>
+                <div class="signature">
+                    <p class="hero-script" style="font-size: 2.5rem; color: var(--primary);">Taste the perfection</p>
+                </div>
+            </div>
+            <div class="about-image scroll-reveal blur-reveal">
+                <div class="image-wrapper">
+                    <img src="assets/images/ambiance-1.png" alt="Olive Restaurant Interior">
+                    <div class="image-accent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Menu Section -->
+    <section class="menu section bg-dark" id="menu">
+        <div class="container">
+            <div class="section-header text-center scroll-reveal fade-up">
+                <p class="hero-script" style="font-size: 3rem; color: var(--primary); margin-bottom:-10px;">Discover</p>
+                <h2 class="section-title text-light">Our Menu</h2>
+                <p class="text-light-muted">Culinary masterpieces crafted for you</p>
+            </div>
+            
+            <div class="menu-categories scroll-reveal fade-up">
+                <div class="menu-category">
+                    <h3 class="category-title">North Indian Specialties</h3>
+                    <ul class="menu-list">
+                        <li>
+                            <div class="menu-item-header">
+                                <h4>Authentic Butter Chicken</h4>
+                                <span class="price">₹450</span>
+                            </div>
+                            <p>Tender chicken simmered in a velvety tomato-butter gravy.</p>
+                        </li>
+                        <li>
+                            <div class="menu-item-header">
+                                <h4>Paneer Butter Masala</h4>
+                                <span class="price">₹380</span>
+                            </div>
+                            <p>Cottage cheese cubes in a rich, creamy tomato sauce.</p>
+                        </li>
+                        <li>
+                            <div class="menu-item-header">
+                                <h4>Dal Makhani</h4>
+                                <span class="price">₹320</span>
+                            </div>
+                            <p>Slow-cooked black lentils infused with cream and butter.</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="menu-category">
+                    <h3 class="category-title">Oriental & Chinese</h3>
+                    <ul class="menu-list">
+                        <li>
+                            <div class="menu-item-header">
+                                <h4>Chilli Chicken (Dry/Gravy)</h4>
+                                <span class="price">₹350</span>
+                            </div>
+                            <p>Crispy chicken tossed in spicy soya sauce with peppers.</p>
+                        </li>
+                        <li>
+                            <div class="menu-item-header">
+                                <h4>Honey Chilli Potato</h4>
+                                <span class="price">₹280</span>
+                            </div>
+                            <p>Crispy potato fingers glazed in sweet honey chilli sauce.</p>
+                        </li>
+                        <li>
+                            <div class="menu-item-header">
+                                <h4>Veg Hakka Noodles</h4>
+                                <span class="price">₹250</span>
+                            </div>
+                            <p>Wok-tossed noodles with julienned vegetables.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4 scroll-reveal fade-up">
+                <a href="assets/images/hero-fallback.png" target="_blank" class="btn-secondary">Download Full PDF Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials / Reviews Section -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <div class="section-header text-center scroll-reveal scale-up">
+                <h2 class="section-title">What Our Guests Say</h2>
+                <p class="text-light-muted">Real experiences from our lovely patrons</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card scroll-reveal fade-up" style="transition-delay: 100ms;">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"The Butter Chicken here is out of this world! The ambiance is perfect for a family dinner. Highly recommended in Roorkee!"</p>
+                    <p class="review-author">- Rahul S.</p>
+                </div>
+                <div class="review-card scroll-reveal fade-up" style="transition-delay: 200ms;">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Beautiful interiors and extremely polite staff. The Dal Makhani and Garlic Naan were cooked to perfection."</p>
+                    <p class="review-author">- Priya M.</p>
+                </div>
+                <div class="review-card scroll-reveal fade-up" style="transition-delay: 300ms;">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Best fine dining experience in Civil Lines. Great portion sizes and authentic Chinese flavors. Will visit again!"</p>
+                    <p class="review-author">- Amit K.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form Section -->
+    <section class="reservation section bg-dark" id="reservation">
+        <div class="container reservation-grid">
+            <div class="reservation-image scroll-reveal slide-right">
+                <img src="assets/images/food-1.png" alt="Butter Chicken Platter">
+            </div>
+            <div class="reservation-form-container scroll-reveal slide-left">
+                <h2 class="section-title">Book a Table</h2>
+                <p style="margin-bottom: 2rem; color: var(--light-muted);">Reserve your spot for an unforgettable culinary journey.</p>
+                <form class="reservation-form" action="#" method="POST">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="date" id="date" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="time" id="time" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <select id="guests" required>
+                            <option value="" disabled selected>Number of Guests</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5">5+ People</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%; border:none; cursor:pointer;">Confirm Reservation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header text-center scroll-reveal fade-up">
+                <h2 class="section-title">Gallery</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item scroll-reveal blur-reveal">
+                    <img src="assets/images/ambiance-1.png" alt="Ambiance 1">
+                </div>
+                <div class="gallery-item span-2 scroll-reveal blur-reveal" style="transition-delay: 100ms;">
+                    <img src="assets/images/hero-fallback.png" alt="Ambiance 2">
+                </div>
+                <div class="gallery-item span-2 scroll-reveal blur-reveal" style="transition-delay: 200ms;">
+                    <img src="assets/images/food-1.png" alt="Ambiance 3">
+                </div>
+                <div class="gallery-item scroll-reveal blur-reveal" style="transition-delay: 300ms;">
+                    <img src="assets/images/food-2.png" alt="Ambiance 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact -->
+    <footer class="footer section bg-darkest" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-info scroll-reveal slide-right">
+                <h2 class="footer-brand">OLIVE</h2>
+                <p>A Multi Cuisine Restaurant</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/olive_roorkee/?hl=en" target="_blank" rel="noopener noreferrer" class="social-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        Follow on Instagram
+                    </a>
+                </div>
+                <div class="contact-details mt-4">
+                    <p><strong>Address:</strong> Civil Lines, Roorkee, Uttarakhand</p>
+                    <p><strong>Phone:</strong> +91 99999 99999</p>
+                    <p><strong>Hours:</strong> 11:00 AM - 11:00 PM</p>
+                </div>
+            </div>
+            
+            <div class="footer-map scroll-reveal slide-left">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3460.597652784534!2d77.8920846755458!3d29.873125975005886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390eb36328106a3b%3A0xc37a93feabc61898!2sOlive%20Multi%20Cuisine%20Restaurant!5e0!3m2!1sen!2sin!4v1718000000000!5m2!1sen!2sin" 
+                    width="100%" 
+                    height="300" 
+                    style="border:0; border-radius: 12px;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+        <div class="footer-bottom text-center mt-4">
+            <p>&copy; 2026 Olive Multi Cuisine Restaurant. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
